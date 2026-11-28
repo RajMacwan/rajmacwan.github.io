@@ -1,10 +1,10 @@
 {
-  "polled": "2026-11-28T04:57:47.390111Z",
+  "polled": "2026-11-28T14:00:52.427688Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Elevated Errors for Cloudflare Workers Subrequests",
+      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "fetched": true
     },
     "fastly": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-11-28T04:57:47.390132Z"
+  "html_written": "2026-11-28T14:00:52.427714Z"
 }
