@@ -1,5 +1,5 @@
 {
-  "polled": "2026-11-28T21:41:36.607603Z",
+  "polled": "2026-11-29T02:40:54.612633Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -44,9 +44,9 @@
       "fetched": false
     },
     "linode": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "Service Issue - Block Storage (BR-GRU)",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Service Issue - Object Storage - EU-central (Frankfurt)",
       "fetched": true
     },
     "aws": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "82 active Salesforce incidents",
+      "description": "78 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-11-28T21:41:36.607632Z"
+  "html_written": "2026-11-29T02:40:54.612661Z"
 }
