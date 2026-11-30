@@ -1,10 +1,10 @@
 {
-  "polled": "2026-11-30T10:22:50.241339Z",
+  "polled": "2026-11-30T23:32:46.400989Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident_name": "Cloudflare Workers API errors during script uploads",
       "fetched": true
     },
     "fastly": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "71 active Salesforce incidents",
+      "description": "72 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,8 +152,8 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "maintenance",
+      "description": "Service Under Maintenance",
       "incident_name": "",
       "fetched": true
     },
@@ -170,15 +170,15 @@
       "fetched": true
     },
     "anthropic": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "Claude for Microsoft 365 add-in missing for some users",
-      "fetched": true
-    },
-    "cursor": {
       "indicator": "none",
       "description": "All Systems Operational",
       "incident_name": "",
+      "fetched": true
+    },
+    "cursor": {
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Origin Webhooks and PR Page Impacted",
       "fetched": true
     },
     "replicate": {
@@ -272,21 +272,21 @@
       "fetched": true
     },
     "coinbase": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "CDP Degraded Performance",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "Bank Payments Unavailable - INR (India)",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Intermittent Delays Loading Messaging Insights in US1",
+      "incident_name": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Intermittent Delays Loading Messaging Insights in US1",
+      "incident_name": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-11-30T10:22:50.241364Z"
+  "html_written": "2026-11-30T23:32:46.401035Z"
 }
