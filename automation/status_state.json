@@ -1,5 +1,5 @@
 {
-  "polled": "2026-11-29T19:11:21.709268Z",
+  "polled": "2026-11-30T01:26:07.292635Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "78 active Salesforce incidents",
+      "description": "71 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "incident_name": "SMS Delivery Delays from Twilio to MTN Yemen",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "incident_name": "SMS Delivery Delays from Twilio to MTN Yemen",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-11-29T19:11:21.709307Z"
+  "html_written": "2026-11-30T01:26:07.292660Z"
 }
