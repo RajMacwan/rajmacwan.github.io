@@ -1,6 +1,5 @@
 {
   "history": [
-    "shadow-ai-what-it-doesnt-know",
     "economics-of-genai-in-enterprise",
     "network-architecture-hybrid-work",
     "tor-for-it-professionals-primer",
@@ -15,8 +14,9 @@
     "data-platform-maturity-lakehouse",
     "detection-engineering-as-a-product",
     "economics-of-genai-in-enterprise",
-    "edr-alone-not-enough"
+    "edr-alone-not-enough",
+    "endpoint-management-zero-trust"
   ],
-  "last_run": "2026-11-23T15:31:48.020645Z",
-  "last_slug": "edr-alone-not-enough"
+  "last_run": "2026-11-30T16:24:33.003935Z",
+  "last_slug": "endpoint-management-zero-trust"
 }
