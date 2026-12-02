@@ -774,6 +774,15 @@
     "date": ""
   },
   {
+    "slug": "year-in-review-2026",
+    "url": "blog/year-in-review-2026.html",
+    "title": "2026 in Review: What MacwanGrid Got Right and Wrong",
+    "summary": "I started MacwanGrid in April 2026 with one rule for myself: at the end of every year, I would publish an honest audit of what I got right, what I got wrong, and what I learned from readers who told me so. This is the first one.",
+    "pill_class": "grid-pill-off",
+    "grid": "OffGrid",
+    "date": ""
+  },
+  {
     "slug": "zero-trust-reality",
     "url": "blog/zero-trust-reality.html",
     "title": "Zero Trust Is Harder Than Vendors Admit",
