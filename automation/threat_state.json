@@ -1,11 +1,11 @@
 {
   "level": "BLUE",
-  "score": 2,
+  "score": 3,
   "headline": "Elevated but steady.",
   "body": "Normal breach cadence. Routine patch discipline sufficient.",
   "meta": {
-    "kev_adds_7d": 5,
+    "kev_adds_7d": 6,
     "active_zero_days": 0
   },
-  "updated": "2026-12-03T05:52:26.559671Z"
+  "updated": "2026-12-04T06:33:21.921079Z"
 }
