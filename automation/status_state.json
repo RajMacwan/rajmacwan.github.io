@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-03T13:07:36.592876Z",
+  "polled": "2026-12-04T08:17:06.412607Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Network Performance Issues in Dallas\u2013Fort Worth",
+      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "fetched": true
     },
     "fastly": {
@@ -32,8 +32,8 @@
       "fetched": true
     },
     "digitalocean": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
+      "indicator": "maintenance",
+      "description": "Service Under Maintenance",
       "incident_name": "Managed Kubernetes Worker Node Connectivity",
       "fetched": true
     },
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "69 active Salesforce incidents",
+      "description": "66 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -176,9 +176,9 @@
       "fetched": true
     },
     "cursor": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Google connectors failing in Grok Bot",
       "fetched": true
     },
     "replicate": {
@@ -278,15 +278,15 @@
       "fetched": true
     },
     "twilio": {
-      "indicator": "maintenance",
-      "description": "Service Under Maintenance",
-      "incident_name": "On Call Engineers are Investigating",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
       "fetched": true
     },
     "sendgrid": {
-      "indicator": "maintenance",
-      "description": "Service Under Maintenance",
-      "incident_name": "On Call Engineers are Investigating",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-03T13:07:36.592933Z"
+  "html_written": "2026-12-04T08:17:06.412644Z"
 }
