@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-05T15:51:44.857267Z",
+  "polled": "2026-12-05T22:37:12.412499Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
       "fetched": true
     },
     "fastly": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Elevated error rates in the Agents API",
+      "incident_name": "Elevated errors in ChatGPT conversations",
       "fetched": true
     },
     "anthropic": {
@@ -272,21 +272,21 @@
       "fetched": true
     },
     "coinbase": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "Bank Payments Unavailable - INR (India)",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Degraded Performance - EFT Deposits",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to MTN Nigeria",
+      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to MTN Nigeria",
+      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-05T15:51:44.857294Z"
+  "html_written": "2026-12-05T22:37:12.412534Z"
 }
