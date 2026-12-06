@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-05T22:37:12.412499Z",
+  "polled": "2026-12-06T03:29:08.554863Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -34,7 +34,7 @@
     "digitalocean": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Managed Kubernetes Worker Node Connectivity",
+      "incident_name": "",
       "fetched": true
     },
     "heroku": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "69 active Salesforce incidents",
+      "description": "65 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -164,9 +164,9 @@
       "fetched": true
     },
     "openai": {
-      "indicator": "minor",
-      "description": "Partial System Degradation",
-      "incident_name": "Elevated errors in ChatGPT conversations",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "Intermittent errors starting and resuming Codex Cloud tasks",
       "fetched": true
     },
     "anthropic": {
@@ -260,8 +260,8 @@
       "fetched": false
     },
     "plaid": {
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "maintenance",
+      "description": "Under Maintenance",
       "incident_name": "",
       "fetched": true
     },
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-05T22:37:12.412534Z"
+  "html_written": "2026-12-06T03:29:08.554886Z"
 }
