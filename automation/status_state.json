@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-06T03:29:08.554863Z",
+  "polled": "2026-12-06T12:29:55.205146Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -260,8 +260,8 @@
       "fetched": false
     },
     "plaid": {
-      "indicator": "maintenance",
-      "description": "Under Maintenance",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "",
       "fetched": true
     },
@@ -274,18 +274,18 @@
     "coinbase": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Degraded Performance - EFT Deposits",
+      "incident_name": "Bank Payment Unavailable - Interac (Canada)",
       "fetched": true
     },
     "twilio": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
       "fetched": true
     },
     "sendgrid": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
       "fetched": true
     },
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-06T03:29:08.554886Z"
+  "html_written": "2026-12-06T12:29:55.205181Z"
 }
