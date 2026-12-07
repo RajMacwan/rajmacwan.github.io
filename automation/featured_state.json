@@ -1,6 +1,5 @@
 {
   "history": [
-    "economics-of-genai-in-enterprise",
     "network-architecture-hybrid-work",
     "tor-for-it-professionals-primer",
     "ai-in-ops-reality-check",
@@ -15,8 +14,9 @@
     "detection-engineering-as-a-product",
     "economics-of-genai-in-enterprise",
     "edr-alone-not-enough",
-    "endpoint-management-zero-trust"
+    "endpoint-management-zero-trust",
+    "breach-notification-state-laws"
   ],
-  "last_run": "2026-11-30T16:24:33.003935Z",
-  "last_slug": "endpoint-management-zero-trust"
+  "last_run": "2026-12-07T16:31:09.060358Z",
+  "last_slug": "breach-notification-state-laws"
 }
