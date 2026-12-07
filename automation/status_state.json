@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-07T02:17:36.720479Z",
+  "polled": "2026-12-07T11:46:33.240458Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "65 active Salesforce incidents",
+      "description": "66 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "incident_name": "Elevated errors with ChatGPT conversations",
       "fetched": true
     },
     "anthropic": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "incident_name": "SMS Delivery Delays from Twilio to Airtel Nigeria",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+      "incident_name": "SMS Delivery Delays from Twilio to Airtel Nigeria",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-07T02:17:36.720505Z"
+  "html_written": "2026-12-07T11:46:33.240490Z"
 }
