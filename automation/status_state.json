@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-09T22:21:42.282859Z",
+  "polled": "2026-12-10T10:38:38.551264Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -32,9 +32,9 @@
       "fetched": true
     },
     "digitalocean": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "AMS3 Network Connectivity",
       "fetched": true
     },
     "heroku": {
@@ -152,9 +152,9 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "dropbox": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "",
+      "incident_name": "Elevated errors with ChatGPT web and Codex Web",
       "fetched": true
     },
     "anthropic": {
@@ -266,9 +266,9 @@
       "fetched": true
     },
     "square": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partial System Degradation",
+      "incident_name": "Multiple Services Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Portability Check Errors for US Port-in Numbers",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Portability Check Errors for US Port-in Numbers",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-09T22:21:42.282886Z"
+  "html_written": "2026-12-10T10:38:38.551293Z"
 }
