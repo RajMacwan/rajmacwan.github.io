@@ -1,11 +1,11 @@
 {
-  "level": "YELLOW",
-  "score": 4,
-  "headline": "Heightened activity.",
-  "body": "Above-average KEV adds this week. Watch your management-plane exposure.",
+  "level": "RED",
+  "score": 9,
+  "headline": "Critical \u2014 surge in progress.",
+  "body": "Pronounced uptick in active exploitation. Treat patch windows as incident response.",
   "meta": {
-    "kev_adds_7d": 9,
-    "active_zero_days": 0
+    "kev_adds_7d": 15,
+    "active_zero_days": 1
   },
-  "updated": "2026-12-09T19:38:42.642214Z"
+  "updated": "2026-12-10T21:35:43.705096Z"
 }
