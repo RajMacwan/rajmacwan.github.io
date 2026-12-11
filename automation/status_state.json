@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-10T10:38:38.551264Z",
+  "polled": "2026-12-11T03:51:42.768829Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -32,9 +32,9 @@
       "fetched": true
     },
     "digitalocean": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "AMS3 Network Connectivity",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "heroku": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Elevated errors with ChatGPT web and Codex Web",
+      "incident_name": "",
       "fetched": true
     },
     "anthropic": {
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Multiple Services Disruption",
+      "incident_name": "Square Credit Card Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-10T10:38:38.551293Z"
+  "html_written": "2026-12-11T03:51:42.768860Z"
 }
