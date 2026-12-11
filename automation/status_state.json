@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-11T03:51:42.768829Z",
+  "polled": "2026-12-11T20:30:47.898474Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "58 active Salesforce incidents",
+      "description": "61 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -260,33 +260,33 @@
       "fetched": false
     },
     "plaid": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "major",
+      "description": "Partial System Outage",
+      "incident_name": "Transfer Payments Delayed or Unavailable",
       "fetched": true
     },
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Square Credit Card Disruption",
+      "incident_name": "Instant Transfers Disruption",
       "fetched": true
     },
     "coinbase": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Bank Payments Unavailable - INR (India)",
+      "incident_name": "Degraded Performance - Wire Transfers and Direct Deposit",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada",
+      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada",
+      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-11T03:51:42.768860Z"
+  "html_written": "2026-12-11T20:30:47.898504Z"
 }
