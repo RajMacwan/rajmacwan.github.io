@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-13T02:23:10.620723Z",
+  "polled": "2026-12-13T16:27:18.408580Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -160,7 +160,7 @@
     "dropbox": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "",
+      "incident_name": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
       "fetched": true
     },
     "openai": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
+      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
+      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-13T02:23:10.620757Z"
+  "html_written": "2026-12-13T16:27:18.408605Z"
 }
