@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-12T10:43:56.986804Z",
+  "polled": "2026-12-13T02:23:10.620723Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "62 active Salesforce incidents",
+      "description": "60 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,8 +152,8 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "maintenance",
-      "description": "Service Under Maintenance",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "",
       "fetched": true
     },
@@ -278,15 +278,15 @@
       "fetched": true
     },
     "twilio": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
       "fetched": true
     },
     "sendgrid": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-12T10:43:56.986834Z"
+  "html_written": "2026-12-13T02:23:10.620757Z"
 }
