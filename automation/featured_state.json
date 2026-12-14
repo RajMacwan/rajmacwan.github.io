@@ -1,6 +1,5 @@
 {
   "history": [
-    "network-architecture-hybrid-work",
     "tor-for-it-professionals-primer",
     "ai-in-ops-reality-check",
     "ai-tier1-soc-triage-six-months",
@@ -15,8 +14,9 @@
     "economics-of-genai-in-enterprise",
     "edr-alone-not-enough",
     "endpoint-management-zero-trust",
-    "breach-notification-state-laws"
+    "breach-notification-state-laws",
+    "business-email-compromise-recovery"
   ],
-  "last_run": "2026-12-07T16:31:09.060358Z",
-  "last_slug": "breach-notification-state-laws"
+  "last_run": "2026-12-14T21:51:43.929442Z",
+  "last_slug": "business-email-compromise-recovery"
 }
