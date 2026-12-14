@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-13T16:27:18.408580Z",
+  "polled": "2026-12-14T06:39:32.043862Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "60 active Salesforce incidents",
+      "description": "58 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,21 +152,21 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Partial Outage Affecting WhatsApp Integration",
       "fetched": true
     },
     "dropbox": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
+      "incident_name": "",
       "fetched": true
     },
     "openai": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partial System Degradation",
+      "incident_name": "Elevated error rates in ChatGPT, Codex",
       "fetched": true
     },
     "anthropic": {
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Instant Transfers Disruption",
+      "incident_name": "Square Credit Card Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -278,15 +278,15 @@
       "fetched": true
     },
     "twilio": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "WhatsApp Business API Message Delays",
       "fetched": true
     },
     "sendgrid": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "WhatsApp Business API Message Delays",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-13T16:27:18.408605Z"
+  "html_written": "2026-12-14T06:39:32.043895Z"
 }
