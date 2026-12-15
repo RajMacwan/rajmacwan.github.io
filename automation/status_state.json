@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-15T02:45:42.067126Z",
+  "polled": "2026-12-15T22:13:33.205440Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident_name": "AI Gateway Meta models returning 503 errors",
       "fetched": true
     },
     "fastly": {
@@ -46,7 +46,7 @@
     "linode": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Service Issue - Linode boot operations",
+      "incident_name": "Service Issue - Block Storage (BR-GRU)",
       "fetched": true
     },
     "aws": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "57 active Salesforce incidents",
+      "description": "60 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,9 +152,9 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "fetched": true
     },
     "dropbox": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Delays opening and sharing files in ChatGPT",
+      "incident_name": "Some private plugin skills may not load in ChatGPT",
       "fetched": true
     },
     "anthropic": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Event Webhook Delays or Expired",
+      "incident_name": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Event Webhook Delays or Expired",
+      "incident_name": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-15T02:45:42.067158Z"
+  "html_written": "2026-12-15T22:13:33.205468Z"
 }
