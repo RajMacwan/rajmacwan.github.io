@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-17T19:13:47.709844Z",
+  "polled": "2026-12-17T22:53:29.313320Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "61 active Salesforce incidents",
+      "description": "62 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Square Credit Card Disruption",
+      "incident_name": "Security Update to Square for Franchises Dashboard",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-17T19:13:47.709889Z"
+  "html_written": "2026-12-17T22:53:29.313365Z"
 }
