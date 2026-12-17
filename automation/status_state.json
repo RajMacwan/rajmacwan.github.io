@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-17T07:15:22.852203Z",
+  "polled": "2026-12-17T14:27:49.370350Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "incident_name": "Network Performance Issues in Asia Pacific",
       "fetched": true
     },
     "fastly": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "incident_name": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+      "incident_name": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-17T07:15:22.852233Z"
+  "html_written": "2026-12-17T14:27:49.370377Z"
 }
