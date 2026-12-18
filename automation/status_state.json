@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-18T07:58:00.338897Z",
+  "polled": "2026-12-18T14:52:05.538391Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -154,7 +154,7 @@
     "zoom": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+      "incident_name": "Service Degradation Affecting Zoom Simulive Webinar",
       "fetched": true
     },
     "dropbox": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Issue creating new support requests",
+      "incident_name": "",
       "fetched": true
     },
     "anthropic": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-18T07:58:00.338919Z"
+  "html_written": "2026-12-18T14:52:05.538440Z"
 }
