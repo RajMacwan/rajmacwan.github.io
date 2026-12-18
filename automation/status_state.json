@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-18T14:52:05.538391Z",
+  "polled": "2026-12-18T19:31:35.603421Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -26,9 +26,9 @@
       "fetched": true
     },
     "render": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Minor Service Outage",
+      "incident_name": "Free services not spinning up and delayed deploys for new free services",
       "fetched": true
     },
     "digitalocean": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "61 active Salesforce incidents",
+      "description": "62 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-18T14:52:05.538440Z"
+  "html_written": "2026-12-18T19:31:35.603461Z"
 }
