@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-18T19:31:35.603421Z",
+  "polled": "2026-12-18T23:03:49.827683Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -28,7 +28,7 @@
     "render": {
       "indicator": "minor",
       "description": "Minor Service Outage",
-      "incident_name": "Free services not spinning up and delayed deploys for new free services",
+      "incident_name": "",
       "fetched": true
     },
     "digitalocean": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "62 active Salesforce incidents",
+      "description": "63 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,9 +152,9 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "Service Degradation Affecting Zoom Simulive Webinar",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "dropbox": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-18T19:31:35.603461Z"
+  "html_written": "2026-12-18T23:03:49.827711Z"
 }
