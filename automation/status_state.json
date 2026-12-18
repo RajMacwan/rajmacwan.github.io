@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-18T01:57:35.431332Z",
+  "polled": "2026-12-18T07:58:00.338897Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Increased HTTP Response Times",
+      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
       "fetched": true
     },
     "fastly": {
@@ -154,7 +154,7 @@
     "zoom": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
+      "incident_name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
       "fetched": true
     },
     "dropbox": {
@@ -274,19 +274,19 @@
     "coinbase": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "INR withdrawals are now available",
+      "incident_name": "",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Log Archive Files in Console Unavailable",
+      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Log Archive Files in Console Unavailable",
+      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-18T01:57:35.431363Z"
+  "html_written": "2026-12-18T07:58:00.338919Z"
 }
