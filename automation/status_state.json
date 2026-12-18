@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-17T22:53:29.313320Z",
+  "polled": "2026-12-18T01:57:35.431332Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "62 active Salesforce incidents",
+      "description": "61 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -154,7 +154,7 @@
     "zoom": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+      "incident_name": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
       "fetched": true
     },
     "dropbox": {
@@ -166,7 +166,7 @@
     "openai": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "",
+      "incident_name": "Issue creating new support requests",
       "fetched": true
     },
     "anthropic": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "incident_name": "Voice Log Archive Files in Console Unavailable",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "incident_name": "Voice Log Archive Files in Console Unavailable",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-17T22:53:29.313365Z"
+  "html_written": "2026-12-18T01:57:35.431363Z"
 }
