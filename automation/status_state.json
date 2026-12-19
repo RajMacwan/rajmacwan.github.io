@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-18T23:03:49.827683Z",
+  "polled": "2026-12-19T02:01:23.090476Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -26,8 +26,8 @@
       "fetched": true
     },
     "render": {
-      "indicator": "minor",
-      "description": "Minor Service Outage",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "",
       "fetched": true
     },
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "63 active Salesforce incidents",
+      "description": "64 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Security Update to Square for Franchises Dashboard",
+      "incident_name": "Square Credit Card Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
+      "incident_name": "Voice Insights Events and Metrics Issues in US East, Ireland, and Australia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
+      "incident_name": "Voice Insights Events and Metrics Issues in US East, Ireland, and Australia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-18T23:03:49.827711Z"
+  "html_written": "2026-12-19T02:01:23.090505Z"
 }
