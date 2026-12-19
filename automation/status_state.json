@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-19T17:54:55.665906Z",
+  "polled": "2026-12-19T20:56:13.939141Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
+      "incident_name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
       "fetched": true
     },
     "fastly": {
@@ -170,9 +170,9 @@
       "fetched": true
     },
     "anthropic": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Some users unable to sign in with Apple on the Claude iOS app",
       "fetched": true
     },
     "cursor": {
@@ -272,8 +272,8 @@
       "fetched": true
     },
     "coinbase": {
-      "indicator": "maintenance",
-      "description": "Service Under Maintenance",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "incident_name": "",
       "fetched": true
     },
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-19T17:54:55.665936Z"
+  "html_written": "2026-12-19T20:56:13.939237Z"
 }
