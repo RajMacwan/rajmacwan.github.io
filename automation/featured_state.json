@@ -1,6 +1,5 @@
 {
   "history": [
-    "tor-for-it-professionals-primer",
     "ai-in-ops-reality-check",
     "ai-tier1-soc-triage-six-months",
     "back-to-school-leader-learning",
@@ -15,8 +14,9 @@
     "edr-alone-not-enough",
     "endpoint-management-zero-trust",
     "breach-notification-state-laws",
-    "business-email-compromise-recovery"
+    "business-email-compromise-recovery",
+    "context-engineering-beats-prompt-engineering"
   ],
-  "last_run": "2026-12-14T21:51:43.929442Z",
-  "last_slug": "business-email-compromise-recovery"
+  "last_run": "2026-12-21T12:29:04.431639Z",
+  "last_slug": "context-engineering-beats-prompt-engineering"
 }
