@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-21T01:22:38.599065Z",
+  "polled": "2026-12-21T07:40:30.746758Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -178,7 +178,7 @@
     "cursor": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "",
+      "incident_name": "Degraded performance on Grok 4.7 Coding",
       "fetched": true
     },
     "replicate": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-21T01:22:38.599095Z"
+  "html_written": "2026-12-21T07:40:30.746806Z"
 }
