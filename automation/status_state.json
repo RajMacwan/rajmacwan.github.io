@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-21T17:16:03.563497Z",
+  "polled": "2026-12-21T23:39:26.150323Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Increased HTTP Errors in Amsterdam",
+      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
       "fetched": true
     },
     "fastly": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-21T17:16:03.563525Z"
+  "html_written": "2026-12-21T23:39:26.150364Z"
 }
