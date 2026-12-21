@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-21T07:40:30.746758Z",
+  "polled": "2026-12-21T17:16:03.563497Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
+      "incident_name": "Increased HTTP Errors in Amsterdam",
       "fetched": true
     },
     "fastly": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "68 active Salesforce incidents",
+      "description": "70 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -170,15 +170,15 @@
       "fetched": true
     },
     "anthropic": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "Some users unable to sign in with Apple on the Claude iOS app",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "cursor": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Degraded performance on Grok 4.7 Coding",
+      "incident_name": "",
       "fetched": true
     },
     "replicate": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+      "incident_name": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+      "incident_name": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-21T07:40:30.746806Z"
+  "html_written": "2026-12-21T17:16:03.563525Z"
 }
