@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-22T11:46:46.852262Z",
+  "polled": "2026-12-22T18:20:19.434967Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-22T11:46:46.852301Z"
+  "html_written": "2026-12-22T18:20:19.434995Z"
 }
