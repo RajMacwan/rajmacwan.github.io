@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-22T18:20:19.434967Z",
+  "polled": "2026-12-22T23:26:50.597662Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -158,8 +158,8 @@
       "fetched": true
     },
     "dropbox": {
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
       "incident_name": "",
       "fetched": true
     },
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Square Credit Card Disruption",
+      "incident_name": "Multiple Services Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "incident_name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-22T18:20:19.434995Z"
+  "html_written": "2026-12-22T23:26:50.597702Z"
 }
