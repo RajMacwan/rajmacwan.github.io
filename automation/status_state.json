@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-23T17:45:10.302670Z",
+  "polled": "2026-12-23T22:16:49.980433Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -268,7 +268,7 @@
     "square": {
       "indicator": "minor",
       "description": "Partial System Degradation",
-      "incident_name": "Multiple Services Disruption",
+      "incident_name": "Account Manager and Sales Calls Disruption",
       "fetched": true
     },
     "coinbase": {
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to CTBC Brazil",
+      "incident_name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Delays from Twilio to CTBC Brazil",
+      "incident_name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-23T17:45:10.302697Z"
+  "html_written": "2026-12-23T22:16:49.980462Z"
 }
