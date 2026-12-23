@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-23T03:31:42.832608Z",
+  "polled": "2026-12-23T10:52:04.545183Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Increased latency and cache purge delays in London, UK",
+      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
       "fetched": true
     },
     "fastly": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-23T03:31:42.832651Z"
+  "html_written": "2026-12-23T10:52:04.545205Z"
 }
