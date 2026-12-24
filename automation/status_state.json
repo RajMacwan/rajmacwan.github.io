@@ -1,10 +1,10 @@
 {
-  "polled": "2026-12-24T09:29:57.965583Z",
+  "polled": "2026-12-24T16:47:56.436318Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "incident_name": "Incorrect geo location for some Cloudflare WARP users",
       "fetched": true
     },
     "fastly": {
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "69 active Salesforce incidents",
+      "description": "70 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "incident_name": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "incident_name": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-24T09:29:57.965625Z"
+  "html_written": "2026-12-24T16:47:56.436362Z"
 }
