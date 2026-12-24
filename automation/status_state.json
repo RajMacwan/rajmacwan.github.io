@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-23T22:16:49.980433Z",
+  "polled": "2026-12-24T02:45:37.939456Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "72 active Salesforce incidents",
+      "description": "69 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-23T22:16:49.980462Z"
+  "html_written": "2026-12-24T02:45:37.939513Z"
 }
