@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-24T21:40:21.839276Z",
+  "polled": "2026-12-25T01:55:21.322907Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "70 active Salesforce incidents",
+      "description": "69 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -274,19 +274,19 @@
     "coinbase": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "",
+      "incident_name": "Disabled Sends/Receives - SEIEVM Network",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-24T21:40:21.839307Z"
+  "html_written": "2026-12-25T01:55:21.322942Z"
 }
