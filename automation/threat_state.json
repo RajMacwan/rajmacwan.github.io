@@ -1,11 +1,11 @@
 {
   "level": "RED",
-  "score": 9,
+  "score": 8,
   "headline": "Critical \u2014 surge in progress.",
   "body": "Pronounced uptick in active exploitation. Treat patch windows as incident response.",
   "meta": {
-    "kev_adds_7d": 19,
+    "kev_adds_7d": 16,
     "active_zero_days": 0
   },
-  "updated": "2026-12-24T12:56:50.439777Z"
+  "updated": "2026-12-25T12:48:26.077456Z"
 }
