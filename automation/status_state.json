@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-26T22:44:54.789145Z",
+  "polled": "2026-12-27T01:58:37.950010Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -200,8 +200,8 @@
       "fetched": false
     },
     "mistral": {
-      "indicator": "critical",
-      "description": "Degraded Performance",
+      "indicator": "minor",
+      "description": "Minor service outage",
       "incident_name": "Investigating issue with Workflows Managed Deployments",
       "fetched": true
     },
@@ -274,19 +274,19 @@
     "coinbase": {
       "indicator": "none",
       "description": "All Systems Operational",
-      "incident_name": "Disabled Sends/Receives - SEIEVM Network",
+      "incident_name": "Delayed Sends and Receives - Solana Network",
       "fetched": true
     },
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
+      "incident_name": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-26T22:44:54.789200Z"
+  "html_written": "2026-12-27T01:58:37.950042Z"
 }
