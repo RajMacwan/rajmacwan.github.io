@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-27T01:58:37.950010Z",
+  "polled": "2026-12-27T08:37:28.127822Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -200,9 +200,9 @@
       "fetched": false
     },
     "mistral": {
-      "indicator": "minor",
-      "description": "Minor service outage",
-      "incident_name": "Investigating issue with Workflows Managed Deployments",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "okta": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-27T01:58:37.950042Z"
+  "html_written": "2026-12-27T08:37:28.127869Z"
 }
