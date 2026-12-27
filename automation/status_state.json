@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-27T20:01:18.150008Z",
+  "polled": "2026-12-27T23:45:43.924088Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
+      "incident_name": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
+      "incident_name": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-27T20:01:18.150037Z"
+  "html_written": "2026-12-27T23:45:43.924175Z"
 }
