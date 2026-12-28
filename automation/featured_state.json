@@ -1,6 +1,5 @@
 {
   "history": [
-    "ai-in-ops-reality-check",
     "ai-tier1-soc-triage-six-months",
     "back-to-school-leader-learning",
     "boring-technology-case",
@@ -15,8 +14,9 @@
     "endpoint-management-zero-trust",
     "breach-notification-state-laws",
     "business-email-compromise-recovery",
-    "context-engineering-beats-prompt-engineering"
+    "context-engineering-beats-prompt-engineering",
+    "dark-web-intel-what-actually-matters"
   ],
-  "last_run": "2026-12-21T12:29:04.431639Z",
-  "last_slug": "context-engineering-beats-prompt-engineering"
+  "last_run": "2026-12-28T13:48:02.860953Z",
+  "last_slug": "dark-web-intel-what-actually-matters"
 }
