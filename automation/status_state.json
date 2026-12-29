@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-28T22:41:27.262001Z",
+  "polled": "2026-12-29T04:25:54.611509Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -75,7 +75,7 @@
     },
     "salesforce": {
       "indicator": "minor",
-      "description": "69 active Salesforce incidents",
+      "description": "68 active Salesforce incidents",
       "incident_name": "{'rootCause': None, 'actionPlan': None, 'pathToResolution': None}",
       "fetched": true
     },
@@ -152,9 +152,9 @@
       "fetched": false
     },
     "zoom": {
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
-      "incident_name": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "incident_name": "",
       "fetched": true
     },
     "dropbox": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-28T22:41:27.262042Z"
+  "html_written": "2026-12-29T04:25:54.611579Z"
 }
