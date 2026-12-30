@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-30T08:39:42.151642Z",
+  "polled": "2026-12-30T17:42:19.771553Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -280,13 +280,13 @@
     "twilio": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "sendgrid": {
       "indicator": "minor",
       "description": "Partially Degraded Service",
-      "incident_name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "incident_name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
       "fetched": true
     },
     "postmark": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-30T08:39:42.151672Z"
+  "html_written": "2026-12-30T17:42:19.771614Z"
 }
