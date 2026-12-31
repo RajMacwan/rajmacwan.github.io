@@ -1,5 +1,5 @@
 {
-  "polled": "2026-12-31T10:30:07.236751Z",
+  "polled": "2026-12-31T18:03:45.812243Z",
   "services": {
     "cloudflare": {
       "indicator": "minor",
@@ -170,9 +170,9 @@
       "fetched": true
     },
     "anthropic": {
-      "indicator": "none",
-      "description": "All Systems Operational",
-      "incident_name": "",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
+      "incident_name": "Some purchases in the Claude iOS app failed or were delayed",
       "fetched": true
     },
     "cursor": {
@@ -320,5 +320,5 @@
       "fetched": false
     }
   },
-  "html_written": "2026-12-31T10:30:07.236802Z"
+  "html_written": "2026-12-31T18:03:45.812288Z"
 }
