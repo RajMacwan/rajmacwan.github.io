@@ -1,11 +1,11 @@
 {
-  "level": "ORANGE",
-  "score": 7,
-  "headline": "High \u2014 active campaigns.",
-  "body": "Exploitation campaigns underway. Validate patch status on internet-facing assets.",
+  "level": "RED",
+  "score": 8,
+  "headline": "Critical \u2014 surge in progress.",
+  "body": "Pronounced uptick in active exploitation. Treat patch windows as incident response.",
   "meta": {
-    "kev_adds_7d": 15,
+    "kev_adds_7d": 16,
     "active_zero_days": 0
   },
-  "updated": "2026-12-31T13:38:58.181917Z"
+  "updated": "2027-01-01T14:08:48.468315Z"
 }
